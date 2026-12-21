@@ -31,6 +31,8 @@ $\color{#472830}\text{As a Nina Fictionkin, I'm not tolerant towards doubles and
 
 $\color{#472830}\text{I block freely and curate my space however I see fit.}$
 
+[My Partner In Crime <3](https://github.com/JeffTheKillsU)
+
 </details>
 
 </div>
