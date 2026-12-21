@@ -29,7 +29,7 @@ $\color{#6c212b}\text{Make sure to check out my Strawpage and leave a gimmick! /
 
 <summary>$\color{#6c212b}\text{About}$</summary>
 
-$\color{#6c212b}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles. >n<}$
+$\color{#6c212b}\text{As a Nina Fictionkin, I'm not tolerant towards doubles and (PT exclusive) Cosplayers. >n<}$
 
 $\color{#6c212b}\text{I block freely and curate my space however I see fit.}$
 
