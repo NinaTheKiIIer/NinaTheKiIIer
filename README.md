@@ -13,8 +13,6 @@ $\color{#6c212b}\text{This Account is fully dedicated to my fictotype Nina The K
 
 $\color{#6c212b}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
-$\color{#6c212b}\text{ENG/DE/RUS. ENG preferred.}$
-
 $\color{#6c212b}\text{Make sure to check out my Strawpage and leave a gimmick! /nf}$
 
 </details>
