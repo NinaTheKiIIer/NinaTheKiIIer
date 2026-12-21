@@ -1,4 +1,4 @@
-***<p align="center">[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1800&pause=1000&color=6c212b&center=true&vCenter=true&width=435&lines=I+wanna+cut+you+open.;See+what+makes+you+tick.;Take+up+space+inside+your+ribs.)](https://git.io/typing-svg)***
+***<p align="center">[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1800&pause=1000&color=6c212b&center=true&vCenter=true&width=435&lines=Go+To+Sleep,+My+Prince.)](https://git.io/typing-svg)***
 
 <div align="center">
 
