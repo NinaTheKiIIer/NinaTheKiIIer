@@ -7,11 +7,15 @@
 
 $\color{#6c212b}\text{GH used for PonyTown}$
 
+$\color{#6c212b}\text{Centi / (@ManicCentipede)'s 2nd Account ! }$
+
 $\color{#6c212b}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
 $\color{#6c212b}\text{ENG/DE/RUS. ENG preferred.}$
 
 $\color{#6c212b}\text{Make sure to check out my Strawpage and leave a gimmick! /nf}$
+
+$\color{#6c212b}\text{This Account is fully dedicated to my fictotype Nina The Killer / Nina Hopkins!! }$
 
 </details>
 
@@ -24,8 +28,6 @@ $\color{#6c212b}\text{Make sure to check out my Strawpage and leave a gimmick! /
 <details>
 
 <summary>$\color{#6c212b}\text{About}$</summary>
-
-$\color{#6c212b}\text{HEYA! This is Centi / (@ManicCentipede)'s 2nd Account! }$
 
 $\color{#6c212b}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles. >n<}$
 
