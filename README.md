@@ -19,7 +19,7 @@ $\color{#6c212b}\text{Make sure to check out my Strawpage and leave a gimmick! /
 
 </details>
 
-***_<p align="center">![](https://komarev.com/ghpvc/?username=ManicCentipede&style=plastic&color=6c212b&abbreviated=true&label=⚠+Centipedes+Collected+⚠&?format=long&?labelColor=C290F7)_***
+***_<p align="center">![](https://komarev.com/ghpvc/?username=NinaTheKiIIer&style=plastic&color=6c212b&abbreviated=true&label=Smiles+Carved&?format=long&?labelColor=C290F7)_***
 
 <div align="center">
 
